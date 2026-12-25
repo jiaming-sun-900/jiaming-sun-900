@@ -1,1 +1,1 @@
-<a href="https://jiaming-sun-900.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png"><img src="assets/banner-light.png" alt="Hi, I’m Jiaming. I build software and web products, and I care most about the interactions people actually touch." width="100%"></picture></a>
+<a href="https://jiaming-sun-900.github.io/"><img src="assets/banner.svg" alt="Hi, I’m Jiaming. I design and build web products, and I care most about the parts people actually touch." width="100%"></a>
